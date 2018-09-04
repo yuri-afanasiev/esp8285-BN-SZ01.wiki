@@ -14,7 +14,7 @@
 #### Ответ
 `Topic /home/room1/led1/BN-SZ01/led/status `
 `Message  {"status":"1","activated":"2"}`
-
+- activated - из какого источника произведено управление 2-mqtt 1-web
 #### Выключение 
 `Topic /home/room1/led1/BN-SZ01/led `
 `Message  {"status":"0"}`
