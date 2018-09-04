@@ -6,7 +6,7 @@
 - fs 
 
 ## Например
-`Topic /home/room1/switch/BN-SZ01/update` 
+`Topic /home/room1/led1/BN-SZ01/update` 
 `Message  {"code":"","fs":""}`
 
 #### Ответ
